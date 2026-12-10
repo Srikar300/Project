@@ -16,6 +16,10 @@ npm run build
 npm run lint
 ```
 
+## Deploying to GitHub Pages
+
+The GitHub Actions workflow builds and deploys the app when changes are pushed to `main`. In the repository settings, open **Pages** and set the build and deployment source to **GitHub Actions**. The workflow automatically uses the repository path for project pages, and client-side routes use hash URLs so they work on static hosting.
+
 ## Demo behavior
 
 Transactions, budgets, savings goals, and advisor conversation history are saved in the browser's `localStorage`. Use **Settings → Reset sample data** to restore the initial examples.

@@ -12,7 +12,7 @@ import {
   Legend, Line, Pie, PieChart, ResponsiveContainer, Tooltip, XAxis, YAxis,
 } from 'recharts'
 import {
-  BrowserRouter, NavLink, Route, Routes, useLocation, useNavigate,
+  HashRouter, NavLink, Route, Routes, useLocation, useNavigate,
   useSearchParams,
 } from 'react-router-dom'
 import {
@@ -120,7 +120,7 @@ function App() {
   }))
 
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Workspace
         transactions={transactions}
         budgets={budgets}
@@ -137,7 +137,7 @@ function App() {
         resetDemo={resetDemo}
         storageError={storageError}
       />
-    </BrowserRouter>
+    </HashRouter>
   )
 }
 
